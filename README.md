@@ -1,6 +1,6 @@
 # AnySTT — Feedback
 
-[![Get it from Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Get%20AnySTT-0067b8?logo=microsoftstore&logoColor=white)](https://apps.microsoft.com/detail/9P53HPP0KFLX)
+[![Get AnySTT from avi12.com](https://img.shields.io/badge/avi12.com-Get%20AnySTT-0067b8)](https://avi12.com/any-stt)
 
 **AnySTT** brings multilingual voice typing to Windows' own **Win + H** panel — dictate in any language your keyboard types, not only the few Windows ships a speech model for.
 
@@ -8,9 +8,9 @@ This repository is where that feedback lives. There's **no source code here** �
 
 ## Get AnySTT
 
-Install it from the Microsoft Store:
+Download it from its page:
 
-**https://apps.microsoft.com/detail/9P53HPP0KFLX**
+**https://avi12.com/any-stt**
 
 ## Report a bug or request a feature
 
